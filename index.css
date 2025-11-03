@@ -1,0 +1,345 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+.section1 {
+    background-image: url('backgroung.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.header-list-elements {
+    font-family: 'Libre Franklin', sans-serif;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 171%;
+    color: #fff;
+    padding: 20px;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.header-list-elements li {
+  transition: color 0.3s ease; 
+}
+
+.header-list-elements li:hover {
+  color: #333;
+}
+
+.header-list-elements li button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 8px 20px; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-size: 16px;
+    transition: all 0.5s ease; 
+}
+
+.header-list-elements li button:hover {
+  background-color: white;
+  color: #333;
+  border-color: #333;
+}
+
+.dot {
+    background: white;
+    width: 5px;
+    height: 5px;
+
+}
+
+.section1-info {
+  text-align: center;
+  margin-top: 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.section1-info h1 {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 700;
+    font-size: 71px;
+    line-height: 110%;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #fff;
+}
+
+.section1-info p {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 185%;
+    text-align: center;
+    color: #fff;
+}
+
+.section1-info button {
+    border-radius: 4px;
+    width: 160px;
+    height: 60px;
+    background: #5ab963;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 187%;
+    text-align: center;
+    color: #fff;
+    
+}
+
+.section1-info button:hover {
+  background: #0056b3;
+}
+
+
+.section2 {
+    margin-top: 5%;
+}
+
+.section2-info {
+  width: 585px;
+  font-size: 24px;
+  line-height: 150%;
+  color: #999;
+  font-weight: 100;
+}
+
+.section2-info span {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 700;
+  color: #000;
+}
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 90px;
+
+}
+.card {
+    width: 377px;
+    height: 330px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+}
+
+.cards div {
+  transition: all 0.3s ease; 
+  transform: scale(1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.cards div:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.card h2 {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    color: #000;
+}
+
+.card p {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 185%;
+    color: #999;
+}
+.section3 {
+    margin-top: 40px;
+}
+
+.section3 img {
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+
+.section4 {
+margin-top: 40px;
+}
+
+.sec4-button {
+    border-radius: 4px;
+    width: 160px;
+    height: 60px;
+    background: #5ab963;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 187%;
+    text-align: center;
+    color: #ffffff;
+    transition: all 0.3s ease; 
+    transform: scale(1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sec4-button:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    align-items: center;
+}
+.section4-info span {
+    font-weight: 700;
+    text-align: center;
+    color: #000;
+}
+.section4-info {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 100;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: center;
+    color: #999;
+    width: 760px;
+    height: 168px;
+    margin: 0 auto;
+}
+
+.section5{
+margin-top: 50px;
+}
+
+.section5-ifno {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+
+}
+.section5-ifno1 {
+    display: flex;
+    justify-content: space-around;
+}
+.text-sec5 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    width: 370px;
+    height: 330px;
+}
+
+.text-sec5 span {
+    font-weight: 700;
+    color: #000
+}
+.text-sec5 {
+font-weight: 100;
+color: #999;
+font-family: 'Libre Franklin', sans-serif;
+font-size: 24px;
+}
+
+.section5-ifno2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.second-text {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 185%;
+    color: #999;
+}
+
+footer {
+    height: 399px;
+    background: #0a0e1a;
+    margin-top: 100px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.logo-text img {
+   width: 126px;
+   height: 30px;
+}
+.logo-text p {
+font-family: 'Libre Franklin', sans-serif;
+font-weight: 100;
+font-size: 12px;
+line-height: 150%;
+color: #666;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    
+}
+
+.footer-list {
+    width: 585px;
+    height: 129px;
+    display: flex;
+    justify-content: space-around;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    color: #fff;
+    
+}
+
+.footer-list li {
+    transition: all 0.2s ease;
+}
+
+.footer-list li:hover {
+    color: #999;
+}
+.footer-list ul {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.svgs {
+    display: flex;
+    gap: 20px;
+}
+
+.svgs {
+}
